@@ -1,0 +1,6 @@
+﻿c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py
+  c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py:26:46 - error: Type of "get" is partially unknown
+  ┬á┬áType of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
+  c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py:27:41 - error: Type of "get" is partially unknown
+  ┬á┬áType of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
+2 errors, 0 warnings, 0 informations

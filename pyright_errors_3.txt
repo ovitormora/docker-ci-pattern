@@ -1,0 +1,11 @@
+﻿c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py
+  c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py:26:13 - error: Type of "password_file" is partially unknown
+  ┬á┬áType of "password_file" is "Unknown | None" (reportUnknownVariableType)
+  c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py:26:41 - error: Type of "get" is partially unknown
+  ┬á┬áType of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
+  c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py:27:13 - error: Type of "password" is partially unknown
+  ┬á┬áType of "password" is "Unknown | None" (reportUnknownVariableType)
+  c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py:27:36 - error: Type of "get" is partially unknown
+  ┬á┬áType of "get" is "Overload[(key: Unknown, default: None = None, /) -> (Unknown | None), (key: Unknown, default: Unknown, /) -> Unknown, (key: Unknown, default: _T@get, /) -> (Unknown | _T@get)]" (reportUnknownMemberType)
+  c:\Users\vitor.inovacao\Documents\Projetos\INFRA\workshop-docker\python-docker-dev-example\config.py:33:16 - error: Return type, "dict[Unknown, Unknown] | Any", is partially unknown (reportUnknownVariableType)
+5 errors, 0 warnings, 0 informations

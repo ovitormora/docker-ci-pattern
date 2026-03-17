@@ -1,5 +1,5 @@
 import os
-from typing import Any
+from typing import Any, cast
 
 from pydantic import (
     PostgresDsn,
@@ -23,14 +23,15 @@ class Settings(BaseSettings):
     @classmethod
     def check_postgres_password(cls, data: Any) -> Any:
         if isinstance(data, dict):
-            password_file: str | None = data.get("POSTGRES_PASSWORD_FILE")
-            password: str | None = data.get("POSTGRES_PASSWORD")
+            d = cast(dict[str, Any], data)
+            password_file = cast(str | None, d.get("POSTGRES_PASSWORD_FILE"))
+            password = cast(str | None, d.get("POSTGRES_PASSWORD"))
             if password_file is None and password is None:
                 raise ValueError(
                     "At least one of POSTGRES_PASSWORD_FILE "
                     "and POSTGRES_PASSWORD must be set."
                 )
-        return data
+        return cast(Any, data)
 
     @field_validator("POSTGRES_PASSWORD_FILE", mode="before")
     @classmethod
